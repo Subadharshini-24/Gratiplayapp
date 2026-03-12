@@ -16,26 +16,32 @@
 <body class="home">
     <!-- nav bar -->
     <nav>
+        <h1 class="logo"> GratiPlay </h1>
         <div class="grati">
-        <img src="images/logo.png" alt="" id="logoimg" width="120px" height="auto">
-        <div class="logo"> GratiPlay </div>
-        </div>
-        <div>
+        <button class="navbar-toggle">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
             <ul class="nav-link">
-               <li><a href="#">Home</a></li>
-               <li><a href="#">Games</a></li>
-               <li><a href="#">Contact</a></li>
+               <li><a href="#front">Home</a></li>
+               <li><a href="#topgames">Games</a></li>
+               <li><a href="#details">Contact</a></li>
             </ul>
-        </div>
+           </div>
     </nav> 
 
-
+    <div><h1 id="front"></h1>
     <!--front page -->
     <div class="front">
         <img src="images/frontimages.png" alt="" height="700px" width="100%">
-        <h1>GratiPlay: <br> Competive fun for Everyone </h1>
+        <!--<h1>GratiPlay: <br> Competive fun for Everyone </h1>-->
     </div>
     <!-- Top Games -->
+    </div>
+
+    <div><h1 id="topgames"></h1>
+        <br><br>
      <section>
         <div class="top-games">
             <h1>Top Games</h1>
@@ -89,12 +95,14 @@
         </div>
         </center>
      </section>
+     </div>
 
+     <div><h1 id="details"></h1>
      <footer>
         <div class="details"><center>
             <div class="foot-head">
-            <img src="images/logo.png" alt="" width="80px" height="auto">
-            <h1 style="padding-top: 15px; letter-spacing: 2px;" id="f1">GratiPlay</h1>
+            <!--<img src="images/logo.png" alt="" width="80px" height="auto">-->
+            <h1 style="padding-top: 15px; letter-spacing: 2px;" id="f1">GratiPlay</h1><br>
             </div></center>
             <center><h2>Follow Us</h2></center>
             <div class="foot-logo">
@@ -106,5 +114,8 @@
             </div>
         </div>
      </footer>
+     </div>
+
+     <script src="script.js"></script>
 </body>
 </html>
